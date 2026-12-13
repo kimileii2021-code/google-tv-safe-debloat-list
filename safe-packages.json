@@ -1,0 +1,16 @@
+{
+  "schema_version": "2026.1",
+  "source": "https://debloattv.com/google-tv-debloat-list/",
+  "generator": "https://debloattv.com/command-generator/",
+  "packages": [
+    {"package": "com.google.android.videos", "platform": "google_tv", "tier": "safe", "note": "Legacy Google Play Movies & TV stub"},
+    {"package": "com.google.android.music", "platform": "android_tv", "tier": "safe", "note": "Legacy Google Play Music stub"},
+    {"package": "com.google.android.play.games", "platform": "google_tv", "tier": "safe", "note": "Google Play Games (safe if unused)"},
+    {"package": "com.google.android.youtube.tvmusic", "platform": "google_tv", "tier": "safe", "note": "YouTube Music TV shortcut"},
+    {"package": "com.netflix.ninja", "platform": "android_tv", "tier": "safe", "note": "Preinstalled Netflix app (safe if unused)"},
+    {"package": "com.amazon.amazonvideo.livingroom", "platform": "android_tv", "tier": "safe", "note": "Preinstalled Prime Video (safe if unused)"},
+    {"package": "com.amazon.avod", "platform": "fire_tv", "tier": "caution", "note": "Fire TV Prime Video client"},
+    {"package": "com.amazon.hedwig", "platform": "fire_tv", "tier": "safe", "note": "Amazon promotional feed helper"},
+    {"package": "com.amazon.advertisingidsettings", "platform": "fire_tv", "tier": "safe", "note": "Fire TV advertising ID settings"}
+  ]
+}
